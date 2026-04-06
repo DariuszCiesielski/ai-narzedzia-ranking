@@ -1,5 +1,9 @@
 🇬🇧 [English](README.md) | 🇵🇱 [Polski](README.pl.md)
 
+![Last updated](https://img.shields.io/badge/Last%20updated-April%202026-blue)
+![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
+![Contributions welcome](https://img.shields.io/badge/Contributions-welcome-brightgreen.svg)
+
 # Ranking narzędzi AI
 
 > Wyselekcjonowany ranking 145+ narzędzi AI — przetestowanych, ocenionych i skategoryzowanych pod kątem biznesu.
@@ -65,6 +69,18 @@ Znasz narzędzie, którego brakuje? Nie zgadzasz się z oceną? Otwórz issue lu
 - Narzędzia popularne na polskim rynku
 - Nowe narzędzia uruchomione w 2025-2026
 - Feedback z realnego użytkowania
+
+## Powiązane repozytoria
+
+- [ai-automatyzacja-biznesu](https://github.com/DariuszCiesielski/ai-automatyzacja-biznesu/blob/main/README.pl.md) — praktyczne przepisy na automatyzacje AI dla MŚP
+- [ai-content-marketing](https://github.com/DariuszCiesielski/ai-content-marketing/blob/main/README.pl.md) — workflow contentowe i użycie narzędzi w realnych kampaniach
+- [claude-code-kompendium](https://github.com/DariuszCiesielski/claude-code-kompendium/blob/main/README.pl.md) — polski przewodnik po jednym z czołowych narzędzi AI do kodu
+
+## Bądź w kontakcie
+
+- **Newsletter**: [AI w Biznesie](https://aiwbiznesie.pl)
+- **LinkedIn**: [Dariusz Ciesielski](https://www.linkedin.com/in/dariuszciesielski/)
+- **Więcej repozytoriów**: [DariuszCiesielski na GitHub](https://github.com/DariuszCiesielski)
 
 ## Zastrzeżenie
 
