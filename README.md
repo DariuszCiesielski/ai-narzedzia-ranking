@@ -1,6 +1,9 @@
 🇬🇧 [English](README.md) | 🇵🇱 [Polski](README.pl.md)
 
-# AI Tools Ranking
+![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
+![Contributions welcome](https://img.shields.io/badge/Contributions-welcome-brightgreen.svg)
+
+# AI Tools Ranking for Polish Businesses
 
 > Curated ranking of 145+ AI tools — tested, scored, and categorized for business use.
 
@@ -65,6 +68,18 @@ Found a tool we missed? Disagree with a score? Open an issue or PR. We're especi
 - Tools popular on the Polish market
 - New tools launched in 2025-2026
 - Real-world usage feedback
+
+## Related Repositories
+
+- [ai-automatyzacja-biznesu](https://github.com/DariuszCiesielski/ai-automatyzacja-biznesu) — practical AI automation recipes for SMBs
+- [ai-content-marketing](https://github.com/DariuszCiesielski/ai-content-marketing) — content workflows and tool usage in real campaigns
+- [claude-code-kompendium](https://github.com/DariuszCiesielski/claude-code-kompendium) — Polish guide to one of the top AI coding tools
+
+## Stay Connected
+
+- **Newsletter**: [AI w Biznesie](https://aiwbiznesie.pl)
+- **LinkedIn**: [Dariusz Ciesielski](https://www.linkedin.com/in/dariuszciesielski/)
+- **More repositories**: [DariuszCiesielski on GitHub](https://github.com/DariuszCiesielski)
 
 ## Disclaimer
 
