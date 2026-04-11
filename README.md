@@ -1,90 +1,71 @@
-🇬🇧 [English](README.md) | 🇵🇱 [Polski](README.pl.md)
+<p align="center">
+  <strong>Ranking narzędzi AI dla biznesu</strong><br/>
+  Kuratorowany ranking 145+ narzędzi AI — przetestowanych, ocenionych i skategoryzowanych pod kątem zastosowań biznesowych.
+</p>
 
-![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
-![Contributions welcome](https://img.shields.io/badge/Contributions-welcome-brightgreen.svg)
+<p align="center">
+  <img src="https://img.shields.io/badge/Język-Polski-red" alt="Polski" />
+  <img src="https://img.shields.io/badge/Licencja-MIT-green" alt="MIT" />
+  <img src="https://img.shields.io/badge/Narzędzia-145%2B-blue" alt="145+ narzędzi" />
+  <img src="https://img.shields.io/badge/Kategorie-10-orange" alt="10 kategorii" />
+</p>
 
-# AI Tools Ranking for Polish Businesses
+## Dlaczego to ważne
 
-> Curated ranking of 145+ AI tools — tested, scored, and categorized for business use.
+| Fakt | Kontekst |
+|------|----------|
+| Rynek narzędzi AI: **$184B w 2025** | I rośnie — wybór jest przytłaczający |
+| **89% firm** testuje nowe narzędzia AI co kwartał | Bez rankingu to loteria |
+| **60% budżetu AI** marnowane na złe narzędzia | Ranking oszczędza pieniądze i czas |
 
-![Last updated](https://img.shields.io/badge/Last%20updated-April%202026-blue)
-![Tools](https://img.shields.io/badge/Tools%20listed-145%2B-green)
-![Categories](https://img.shields.io/badge/Categories-10-orange)
+Każde narzędzie ocenione w skali 1–10 według 5 kryteriów. Fokus na **praktyczne zastosowanie biznesowe** — nie hype, nie benchmarki, ale realna użyteczność.
 
-## What is this?
+## Co zawiera
 
-A curated, opinionated ranking of AI tools for business. Each tool has been evaluated on a consistent 1-10 scale across multiple criteria. The focus is on **practical business use** — not hype, not benchmarks, but real-world utility.
+### Kategorie narzędzi
 
-## Who is this for?
+| Kategoria | Przykłady | Opis |
+|-----------|-----------|------|
+| [Automatyzacja](categories/automatyzacja.md) | n8n, Make.com, Zapier | Platformy automatyzacji workflow |
+| [Content AI](categories/content-ai.md) | ChatGPT, Claude, Jasper | Tworzenie treści i copywriting |
+| [Grafika AI](categories/grafika-ai.md) | Midjourney, DALL-E, Canva AI | Generowanie obrazów i designu |
+| [Voice AI](categories/voiceboty.md) | ElevenLabs, Vapi, Bland.ai | Synteza głosu i voiceboty |
+| [CRM i sprzedaż](categories/crm-sprzedaz.md) | HubSpot, Pipedrive, Apollo | Automatyzacja sprzedaży |
+| [Analityka](categories/analityka.md) | GA4, Hotjar, Mixpanel | Analiza danych i insighty |
+| [Kodowanie AI](categories/kodowanie-ai.md) | Claude Code, Cursor, Copilot | Programowanie z AI |
+| [SEO](categories/seo.md) | NeuronWriter, Surfer, Ahrefs | Optymalizacja pod wyszukiwarki |
+| [Wideo AI](categories/video-ai.md) | HeyGen, Synthesia, Runway | Generowanie wideo |
+| [Email marketing](categories/email-marketing.md) | MailerLite, ConvertKit, Brevo | Automatyzacja kampanii email |
 
-- Business owners evaluating AI tools
-- Marketing teams looking for the right stack
-- Freelancers and consultants building workflows
-- Anyone overwhelmed by the AI tool landscape
+### Metodologia oceny
 
-## Categories
+| Kryterium | Waga | Co mierzymy |
+|-----------|------|-------------|
+| Funkcjonalność | 30% | Kluczowe funkcje, kompletność |
+| Łatwość użycia | 20% | Krzywa uczenia, jakość UX |
+| Cena/wartość | 20% | Koszt względem dostarczonej wartości |
+| Polski rynek | 15% | Obsługa języka polskiego, dostępność |
+| Integracje | 15% | API, webhooki, kompatybilność |
 
-| Category | Tools | Description |
-|----------|-------|-------------|
-| [Automation](categories/automatyzacja.md) | n8n, Make.com, Zapier... | Workflow automation platforms |
-| [Content AI](categories/content-ai.md) | ChatGPT, Claude, Jasper... | Content creation and writing |
-| [Graphics AI](categories/grafika-ai.md) | Midjourney, DALL-E, Canva AI... | Image and design generation |
-| [Voice AI](categories/voiceboty.md) | ElevenLabs, Vapi, Bland.ai... | Voice synthesis and voice bots |
-| [CRM & Sales](categories/crm-sprzedaz.md) | HubSpot, Pipedrive, Apollo... | Sales automation and CRM |
-| [Analytics](categories/analityka.md) | GA4, Hotjar, Mixpanel... | Data analytics and insights |
-| [AI Coding](categories/kodowanie-ai.md) | Claude Code, Cursor, Copilot... | AI-assisted development |
-| [SEO](categories/seo.md) | NeuronWriter, Surfer, Ahrefs... | Search engine optimization |
-| [Video AI](categories/video-ai.md) | HeyGen, Synthesia, Runway... | AI video generation |
-| [Email Marketing](categories/email-marketing.md) | MailerLite, ConvertKit, Brevo... | Email automation and campaigns |
+→ [Pełny ranking z ocenami](ranking/README.md) | [Szczegółowa metodologia](methodology/jak-oceniamy.md) | [Kryteria oceny](methodology/kryteria.md)
 
-## Main Ranking Table
+## Dla kogo
 
-→ [Full sortable ranking](ranking/README.md) with scores, pricing, and quick verdicts.
+- ✅ Właściciele firm szukający sprawdzonych narzędzi AI
+- ✅ Zespoły marketingowe dobierające optymalny stack
+- ✅ Freelancerzy i konsultanci budujący workflow z AI
+- ✅ Każdy, kto gubi się w labiryncie narzędzi AI i chce konkretnych rekomendacji
 
-## Scoring Methodology
+## Chcesz to wdrożyć?
 
-Each tool is evaluated on a **1-10 scale** across 5 criteria:
+Wiedza jest darmowa. Wdrożenie wymaga narzędzi.
 
-| Criterion | Weight | What we measure |
-|-----------|--------|----------------|
-| Functionality | 30% | Core features, completeness |
-| Ease of use | 20% | Learning curve, UX quality |
-| Price/value | 20% | Cost relative to delivered value |
-| Polish market | 15% | Polish language support, local availability |
-| Integration | 15% | API, webhooks, ecosystem compatibility |
+👉 **[AI w Biznesie](https://aiwbiznesie.online)** — blog, case studies, narzędzia AI dla firm
 
-→ [Detailed methodology](methodology/jak-oceniamy.md) | [Evaluation criteria](methodology/kryteria.md)
+👉 **[Umów rozmowę](https://aiwbiznesie.online/kontakt/)** — pomogę dobrać narzędzia i zbudować stack AI dla Twojej firmy
 
-## How to Use This Ranking
+## Licencja
 
-1. **Find your category** — pick the area you need a tool for
-2. **Check the score** — higher is better, but read the verdict
-3. **Compare alternatives** — each category has 2-3 top picks
-4. **Consider your needs** — a 10/10 tool that's overkill for you is worse than a 7/10 that fits
+MIT
 
-## Contributing
-
-Found a tool we missed? Disagree with a score? Open an issue or PR. We're especially interested in:
-- Tools popular on the Polish market
-- New tools launched in 2025-2026
-- Real-world usage feedback
-
-## Related Repositories
-
-- [ai-automatyzacja-biznesu](https://github.com/DariuszCiesielski/ai-automatyzacja-biznesu) — practical AI automation recipes for SMBs
-- [ai-content-marketing](https://github.com/DariuszCiesielski/ai-content-marketing) — content workflows and tool usage in real campaigns
-- [claude-code-kompendium](https://github.com/DariuszCiesielski/claude-code-kompendium) — Polish guide to one of the top AI coding tools
-
-## Stay Connected
-
-- **Newsletter**: [AI w Biznesie](https://aiwbiznesie.pl)
-- **LinkedIn**: [Dariusz Ciesielski](https://www.linkedin.com/in/dariuszciesielski/)
-- **More repositories**: [DariuszCiesielski on GitHub](https://github.com/DariuszCiesielski)
-
-## Disclaimer
-
-Scores reflect our assessment as of April 2026. AI tools evolve rapidly — a tool rated 6/10 today may be 9/10 next quarter. We update regularly.
-
-## License
-
-MIT — share freely, adapt for your needs.
+<p align="center"><sub>Zbudowane przez <a href="https://aiwbiznesie.online">AI w Biznesie</a></sub></p>
